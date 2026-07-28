@@ -77,6 +77,10 @@ web_modules/
 # Next.js build output
 .next
 out
+next-env.d.ts
+
+# The FileStore's database — connected galleries and their catalogues.
+/data
 
 # Nuxt.js build / generate output
 .nuxt

@@ -1,0 +1,1558 @@
+{
+  "gallery_connect": "0.1",
+  "gallery": {
+    "name": "Duke&Lume",
+    "url": "https://dukelume.com",
+    "description": "Duke&Lume is a digital art gallery — a quiet, museum-like space for a collection of works born from imagination and crafted with detail.",
+    "creator": {
+      "type": "organization",
+      "name": "Duke&Lume",
+      "url": "https://dukelume.com"
+    },
+    "contact": {
+      "email": "contact@dukelume.com",
+      "url": "https://dukelume.com/contact"
+    },
+    "links": [
+      {
+        "rel": "instagram",
+        "url": "https://instagram.com/dukelume"
+      }
+    ]
+  },
+  "permissions": {
+    "index": true,
+    "store_images": true,
+    "display_images": true,
+    "attribution_required": true
+  },
+  "collections": [
+    {
+      "source_id": "mineral-forms",
+      "title": "Mineral Forms",
+      "url": "https://dukelume.com/collections/mineral-forms",
+      "description_text": "Mineral Forms looks at the earth's raw material — crystal, ore, patinated metal — as though it were alive. Each work treats stone the way a portraitist treats a face: with patience, reverence and an eye for the single catching detail.",
+      "year_start": 2023,
+      "year_end": 2025,
+      "position": 0
+    },
+    {
+      "source_id": "ornamental-nature",
+      "title": "Ornamental Nature",
+      "url": "https://dukelume.com/collections/ornamental-nature",
+      "description_text": "Ornamental Nature grows where the botanical meets the jeweller's bench. Flowers become gemstones, leaves turn to gold, and the fragile is remade into something that refuses to wilt.",
+      "year_start": 2023,
+      "year_end": 2024,
+      "position": 1
+    },
+    {
+      "source_id": "noble-creatures",
+      "title": "Noble Creatures",
+      "url": "https://dukelume.com/collections/noble-creatures",
+      "description_text": "Noble Creatures is a court of imagined beings — birds and beasts crowned in filigree and gemstone, painted in heavy oil. They meet the viewer as equals: sovereign, unhurried and entirely unbothered.",
+      "year_start": 2024,
+      "year_end": 2026,
+      "position": 2
+    },
+    {
+      "source_id": "imagined-interiors",
+      "title": "Imagined Interiors",
+      "url": "https://dukelume.com/collections/imagined-interiors",
+      "description_text": "Imagined Interiors builds rooms that never existed and fills them with characters who are not quite people. Deadpan luxury, painted with complete seriousness.",
+      "year_start": 2023,
+      "year_end": 2025,
+      "position": 3
+    },
+    {
+      "source_id": "personae",
+      "title": "Personae",
+      "url": "https://dukelume.com/collections/personae",
+      "description_text": "Personae gathers portraits of character — faces met, imagined or remembered. Each is a study in presence: the way a person insists on being exactly themselves.",
+      "year_start": 2024,
+      "year_end": 2026,
+      "position": 4
+    },
+    {
+      "source_id": "places-and-memory",
+      "title": "Places & Memory",
+      "url": "https://dukelume.com/collections/places-and-memory",
+      "description_text": "Places & Memory steps outside the studio. Weathered doorways, sunlit lanes, a waiting dog — quiet scenes held in warm light, more about the feeling a place leaves behind than the place itself.",
+      "year_start": 2024,
+      "year_end": 2024,
+      "position": 5
+    },
+    {
+      "source_id": "reliquaries",
+      "title": "Reliquaries",
+      "url": "https://dukelume.com/collections/reliquaries",
+      "description_text": "Reliquaries follows a single idea across many works: a plant form opened just enough to reveal the treasure it protects. Amber caught in a spent grain, turquoise wrapped in gauze, crystal blooming from stone — each is a small shrine to the act of keeping.",
+      "year_start": 2024,
+      "year_end": 2026,
+      "position": 6
+    },
+    {
+      "source_id": "allegories",
+      "title": "Allegories",
+      "url": "https://dukelume.com/collections/allegories",
+      "description_text": "Allegories gathers the works that mean something beyond themselves: a balance, a feather, a stone. Each is a small proposition set out in paint — weight against lightness, permanence against passing — left for the viewer to settle.",
+      "year_start": 2026,
+      "year_end": 2026,
+      "position": 7
+    }
+  ],
+  "artworks": [
+    {
+      "source_id": "the-sovereign",
+      "canonical_url": "https://dukelume.com/artwork/the-sovereign",
+      "title": "The Sovereign",
+      "subtitle": "Authority without a throne",
+      "year": 2026,
+      "excerpt": "A jewelled bird crowned in gold and gemstone, meeting the viewer's eye without fear.",
+      "description_text": "The Sovereign sits at the threshold between the animal and the divine — feathers rendered as enamel and precious stone, a gaze that asks for nothing. It is the opening voice of the Noble Creatures collection.",
+      "process_note": "Built up in heavy digital oil, then worked over by hand at full size — the filigree and set stones were painted last, one catch of light at a time.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "noble-creatures",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-sovereign.jpg",
+          "width": 1707,
+          "height": 2560,
+          "alt": "A painterly close portrait of a regal bird with a jewelled golden crown, deep amber eyes, an iridescent beak and a breast set with gemstones, against a textured olive-green oil background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:ce93d10445678db9424243b3935dad28511be99333bba98e3b080c34c05316f6"
+    },
+    {
+      "source_id": "the-connoisseurs",
+      "canonical_url": "https://dukelume.com/artwork/the-connoisseurs",
+      "title": "The Connoisseurs",
+      "subtitle": "Refinement, played entirely straight",
+      "year": 2025,
+      "excerpt": "Two bulldogs in couture take their morning in a sunlit Parisian salon, absorbed in the world of art.",
+      "description_text": "The Connoisseurs imagines a household where taste is everything and no one is quite human. One reads Le Monde de l'Art; the other watches the city from the balcony. A gentle satire of refinement, painted with complete seriousness.",
+      "process_note": "Composed like a period interior photograph: one window as the only light source, everything else built to obey it.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "imagined-interiors",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-connoisseurs.jpg",
+          "width": 1537,
+          "height": 1023,
+          "alt": "A photorealistic scene of two English bulldogs dressed as 19th-century aristocrats in a sunlit Parisian salon — one in a lace gown by the window, one in a suit reading a newspaper in an armchair — with a marble bust and a large gold-and-black abstract painting.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:91fda5578b432b5808ae075ef6459858a339de84caa5ac304533ac11ccbb87d4"
+    },
+    {
+      "source_id": "blue-reliquary",
+      "canonical_url": "https://dukelume.com/artwork/blue-reliquary",
+      "title": "Blue Reliquary",
+      "year": 2025,
+      "excerpt": "A gem-crusted stone bowl bearing jewelled blooms, set deep in a weathered niche.",
+      "description_text": "Blue Reliquary treats stone and gemstone as something almost sacred. Raw crystal, patinated metal and deep-blue blossoms gather in a vessel that feels excavated rather than made — a small altar to the mineral world.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "mineral-forms",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/blue-reliquary.jpg",
+          "width": 1707,
+          "height": 2560,
+          "alt": "A photorealistic dark-teal stone bowl encrusted with raw gemstones and gold, holding jewel-covered blue flowers, set inside a weathered painterly wall niche.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:3326084bea3e676e2a8b41ca5da1c0a109c948f84041e0bec18d73c2d1412025"
+    },
+    {
+      "source_id": "porcelain-requiem",
+      "canonical_url": "https://dukelume.com/artwork/porcelain-requiem",
+      "title": "Porcelain Requiem",
+      "year": 2024,
+      "excerpt": "A blue-and-white vase caught mid-dissolution, its painted roses drifting into ink and smoke.",
+      "description_text": "Porcelain Requiem holds a single quiet contradiction — a vessel built to last forever, shown in the act of coming undone. The cobalt roses lift off the glaze and disperse as ink: a meditation on beauty and impermanence.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "surreal",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "allegories",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/porcelain-requiem.jpg",
+          "width": 816,
+          "height": 1456,
+          "alt": "A blue-and-white porcelain vase painted with cobalt roses, its upper half dissolving into drifting black ink and smoke against a pale background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:ad997120b87d032ab9952a4db71d1579bde09363f2973f114fd0ba2dc37486f8"
+    },
+    {
+      "source_id": "grande-dame",
+      "canonical_url": "https://dukelume.com/artwork/grande-dame",
+      "title": "Grande Dame",
+      "year": 2024,
+      "excerpt": "A portrait of late-blooming glamour — violet curls, rose-tinted lenses and rings on every finger.",
+      "description_text": "Grande Dame is a study in refusing to fade. Every choice — the lilac hair, the tinted glasses, the crimson mouth — is a small act of defiance, worn with total ease.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "personae",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/grande-dame.jpg",
+          "width": 1024,
+          "height": 1024,
+          "alt": "A photorealistic portrait of an elderly woman with voluminous lilac-grey curls, large rose-tinted round sunglasses, red lipstick and statement jewellery, resting her chin on ringed fingers against a deep teal background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:3de4a7ecbb51c3da29774737a56b4664a5249c3ee8d765557115efba89c653bd"
+    },
+    {
+      "source_id": "the-regent",
+      "canonical_url": "https://dukelume.com/artwork/the-regent",
+      "title": "The Regent",
+      "year": 2025,
+      "excerpt": "A long-necked bird in heavy oil, one eye ringed by a crown of gold and gemstone.",
+      "description_text": "The Regent is painted almost as sculpture — thick, deliberate strokes building feather and jewel alike. Where The Sovereign meets your gaze head-on, the Regent turns in profile, aloof and unhurried.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "noble-creatures",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-regent.jpg",
+          "width": 1707,
+          "height": 2560,
+          "alt": "A heavily impasto oil painting of a long-necked bird in profile against a sea-green background, one eye encircled by an ornate crown of gold filigree and coloured gemstones.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:ce09f55023b449f57d192f21b2c65086cb38641baeb42961df4af3c71a0aa544"
+    },
+    {
+      "source_id": "gemstone-bloom",
+      "canonical_url": "https://dukelume.com/artwork/gemstone-bloom",
+      "title": "Gemstone Bloom",
+      "year": 2024,
+      "excerpt": "An ornate golden chalice holding a bloom of blue gemstones, in the manner of an old-master still life.",
+      "description_text": "Gemstone Bloom borrows the language of the classical still life — dark ground, single light, a precious vessel — and swaps petals for polished stone. Beauty made to outlast the season it imitates.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "ornamental-nature",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/gemstone-bloom.jpg",
+          "width": 928,
+          "height": 1232,
+          "alt": "An old-master style still life of an ornate golden chalice set with a turquoise cabochon, holding a bouquet of blue gemstone 'flowers' with gilded leaves, against a dark background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:65f873d22323d5344b3fec39e759c0c41ab44586213723d31027bd42942aa75d"
+    },
+    {
+      "source_id": "the-herald",
+      "canonical_url": "https://dukelume.com/artwork/the-herald",
+      "title": "The Herald",
+      "year": 2025,
+      "excerpt": "A jewelled kingfisher with a rose-pink crest, feathers set like stained glass against verdigris.",
+      "description_text": "The Herald wears its plumage as regalia — wings inlaid with pink and blue stones bound in gold, feathers rendered as cloisonné. A messenger dressed for an occasion that never ends.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "noble-creatures",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-herald.jpg",
+          "width": 1435,
+          "height": 2560,
+          "alt": "A painterly close portrait of a jewelled kingfisher-like bird with a rose-pink crest and a beak, its wing and breast set with pink, blue and gold gemstones like stained glass, against a teal verdigris background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:17f4fe48faf17c2b714ba39ce0cd0561ba1720a4d682d0f00b30d3dfcfc5b8e7"
+    },
+    {
+      "source_id": "mother-lode",
+      "canonical_url": "https://dukelume.com/artwork/mother-lode",
+      "title": "Mother Lode",
+      "year": 2024,
+      "excerpt": "A single boulder split open to reveal a hoard of raw crystal and coloured ore.",
+      "description_text": "Mother Lode frames raw geology like treasure in a vault — topaz blue, ruby red and rough ore packed into one stone, set into a weathered niche. The earth's own jewellery box, caught mid-discovery.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "mineral-forms",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/mother-lode.jpg",
+          "width": 1707,
+          "height": 2560,
+          "alt": "A photorealistic rough boulder packed with raw blue topaz, pink and red crystals and coloured ore, set inside a weathered painterly niche.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:b01890398bae14a897811ad774c8974499103e1aa2e8853f92ef5cba5fa62e5c"
+    },
+    {
+      "source_id": "the-appointment",
+      "canonical_url": "https://dukelume.com/artwork/the-appointment",
+      "title": "The Appointment",
+      "year": 2025,
+      "excerpt": "A poodle in a robe takes a manicure and a magazine at an impeccably cream spa.",
+      "description_text": "The Appointment continues the world of The Connoisseurs — a life of complete leisure lived by creatures who are not quite people. Here a poodle reads PAPLUX while a groomer sees to its paw. Deadpan luxury.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "imagined-interiors",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-appointment.jpg",
+          "width": 1402,
+          "height": 1122,
+          "alt": "A photorealistic scene of a cream standard poodle in a bathrobe reading a magazine titled PAPLUX in a plush beige spa, while a gloved attendant files its paw amid candles, roses and rows of nail polish.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:646405d86246a89ec77663e286225663720903d4fb838dcc7fcc7e7ec0d75186"
+    },
+    {
+      "source_id": "the-treasurer",
+      "canonical_url": "https://dukelume.com/artwork/the-treasurer",
+      "title": "The Treasurer",
+      "subtitle": "Everything it ever took, worn at once",
+      "year": 2026,
+      "excerpt": "A raven wearing its whole hoard — gold filigree and set stones laid over black iridescent feathers.",
+      "description_text": "The Treasurer takes the corvid's logic entirely seriously: everything it ever carried off, worn at once. Amethyst at the brow, citrine and peridot down the wing, a gilded plinth to stand on — and underneath all of it a plain black bird that has clearly won.",
+      "process_note": "The ground was scraped back to bare gold in places so the bird stands against a wall that is already treasure — the black of the feathers is the only cool colour left in the picture.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "noble-creatures",
+      "tags": {
+        "subject": [
+          "raven",
+          "bird",
+          "jewellery"
+        ],
+        "color": [
+          "black",
+          "gold",
+          "amethyst"
+        ],
+        "mood": [
+          "opulent",
+          "regal",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-treasurer.jpg",
+          "width": 1054,
+          "height": 1492,
+          "alt": "A painterly portrait of a black raven in profile, its head, breast and wing encrusted with gold filigree and coloured gemstones — amethyst, citrine and peridot — perched on an ornate gilded pedestal against a mottled gold and verdigris background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:e0ede7165684f488fca2b086d4b5c0f6fb84a031d9fd36d8defeb8ff8cee5737"
+    },
+    {
+      "source_id": "the-confidants",
+      "canonical_url": "https://dukelume.com/artwork/the-confidants",
+      "title": "The Confidants",
+      "year": 2024,
+      "excerpt": "Two cranes turned toward one another, sculpted in soft pastel relief among reeds.",
+      "description_text": "The Confidants is modelled like a plaster bas-relief — a pair of cranes among reeds and blossom, rendered in low sculptural relief. Two creatures caught mid-conversation, forever.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "illustrative",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "ornamental-nature",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-confidants.jpg",
+          "width": 928,
+          "height": 1232,
+          "alt": "A soft pastel sculptural bas-relief of two white cranes turned toward each other among reeds, grasses and pink blossom in cream and blush tones.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:2b04894b8adc3dca4bea25e74206a8abdc2a9bdcf183d938765c6a0061055b37"
+    },
+    {
+      "source_id": "agate-bloom",
+      "canonical_url": "https://dukelume.com/artwork/agate-bloom",
+      "title": "Agate Bloom",
+      "year": 2024,
+      "excerpt": "A pastel bloom opening around a banded agate held at its heart.",
+      "description_text": "Agate Bloom states the Reliquaries idea in miniature — the botanical and the mineral fused. Thick, buttery strokes build petals of peach and blue around a single striped stone.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/agate-bloom.jpg",
+          "width": 720,
+          "height": 1280,
+          "alt": "A heavily impasto painting of a large pastel flower — peach and cream petals — opening around a smooth banded blue-and-tan agate stone at its centre.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:0dae237c2f13ea382676fbe8b7a18569c648214d353d286802ddb1b5f126d388"
+    },
+    {
+      "source_id": "at-the-threshold",
+      "canonical_url": "https://dukelume.com/artwork/at-the-threshold",
+      "title": "At the Threshold",
+      "year": 2024,
+      "excerpt": "A dog waits in the doorway of a weathered house, half in shadow.",
+      "description_text": "At the Threshold is quiet and unstaged — a village dog sitting where the light meets the dark of an old doorway. A picture about waiting, and about places that hold their own memory.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "places-and-memory",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/at-the-threshold.jpg",
+          "width": 1232,
+          "height": 928,
+          "alt": "A muted, moody photograph of a shaggy grey-and-white dog sitting in the shadowed doorway of a weathered old house beside a peeling pale-blue wooden door.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:6c0f66bcc2f7f83856972586c23d3988887210ecf7c57251e455e2323c6cc372"
+    },
+    {
+      "source_id": "blue-hour-ostuni",
+      "canonical_url": "https://dukelume.com/artwork/blue-hour-ostuni",
+      "title": "Blue Hour, Ostuni",
+      "year": 2024,
+      "excerpt": "A pale-blue camper resting in a sunlit southern-Italian lane.",
+      "description_text": "Blue Hour, Ostuni is a postcard from a place remembered more than seen — a weathered blue camper wedged into a narrow stone lane, flowers at its feet, warm light on old plaster.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "places-and-memory",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/blue-hour-ostuni.jpg",
+          "width": 1344,
+          "height": 896,
+          "alt": "A vintage pale-blue Volkswagen camper van parked in a narrow, sun-warmed old-town stone lane with weathered buildings and pots of flowers.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:f7849628b90cae0b37d5a74acc84ebc6a9376ca36e2303d43489defb4121a4df"
+    },
+    {
+      "source_id": "arcadia",
+      "canonical_url": "https://dukelume.com/artwork/arcadia",
+      "title": "Arcadia",
+      "year": 2025,
+      "excerpt": "A face painted as a landscape — cypress, a golden temple and a crescent moon.",
+      "description_text": "Arcadia turns a portrait into a country. A Mediterranean scene — cypress trees, a gilded temple, a thin gold moon — is painted across the skin, so the person and the place they carry become one image.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "personae",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/arcadia.jpg",
+          "width": 784,
+          "height": 1168,
+          "alt": "A photorealistic portrait of a green-eyed woman whose face is painted with a blue-and-gold Mediterranean landscape — cypress trees, a golden temple and a crescent moon — with gilded lips.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:1eb856a3dcb22bb7e5770e1a37df1f5cec4940d48123c40e2b751366f9fa1e43"
+    },
+    {
+      "source_id": "the-muse",
+      "canonical_url": "https://dukelume.com/artwork/the-muse",
+      "title": "The Muse",
+      "year": 2025,
+      "excerpt": "An elegance without a face — a sculpted figure in a flowing teal-and-bronze gown.",
+      "description_text": "The Muse is a persona rather than a person: a faceless figure in a wide hat and liquid gown, cast as if in enamelled metal and set in a marble niche. Style itself, standing still.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "modern",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "personae",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-muse.jpg",
+          "width": 784,
+          "height": 1168,
+          "alt": "A glossy sculptural figure of an elegant faceless woman in a wide-brimmed hat and a flowing teal-and-bronze gown, standing in a marble niche.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:a0e639b3d4c91d97fd763cac76e9117eea1bde8b4375ddcf49198294a4429057"
+    },
+    {
+      "source_id": "the-empress",
+      "canonical_url": "https://dukelume.com/artwork/the-empress",
+      "title": "The Empress",
+      "year": 2025,
+      "excerpt": "A profile in an amber headdress and armoured collar, painted in the old manner.",
+      "description_text": "The Empress is painted like a rediscovered old master — a woman in profile, eyes lowered, crowned in a headdress of amber and blackened metal. Composure rendered as regalia.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "personae",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-empress.jpg",
+          "width": 928,
+          "height": 1232,
+          "alt": "An old-master style oil portrait of a woman in profile with lowered eyes, wearing an ornate amber-and-bronze headdress and a ribbed armoured collar, against a dark background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:effba5037977ca1d18d3c86fff6d779efcfcfbbc39db4d7848b34d2864f0fe90"
+    },
+    {
+      "source_id": "homeland",
+      "canonical_url": "https://dukelume.com/artwork/homeland",
+      "title": "Homeland",
+      "subtitle": "A place worn on the skin",
+      "year": 2025,
+      "excerpt": "A savanna sunset painted across a face — an acacia, the low sun, a gold ring.",
+      "description_text": "Homeland carries a place on the skin: an African savanna at dusk — a lone acacia, banded sunset light — painted across a serene face with eyes closed. Belonging, worn openly.",
+      "process_note": "The savanna was painted as its own landscape first, then laid over the portrait and pushed until light on skin and light in the scene agreed.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "personae",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/homeland.jpg",
+          "width": 896,
+          "height": 1344,
+          "alt": "A close photorealistic portrait of a Black woman with eyes closed and a gold nose ring, her face painted with an African savanna sunset — a lone acacia tree, the low sun and banded orange light.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:cbfc4a126bfd2b25d5e031fbdf365b907738c2f2f61a7fd0bbfd18a279d205df"
+    },
+    {
+      "source_id": "chalcedony",
+      "canonical_url": "https://dukelume.com/artwork/chalcedony",
+      "title": "Chalcedony",
+      "year": 2024,
+      "excerpt": "A translucent shell of chalcedony opened to show crystal, amber orbs and pale fibre.",
+      "description_text": "Chalcedony sits on a windowsill like a relic caught in low light — a great translucent shell split open to reveal quartz, amber cabochons and a braid of pale fibre. Geology as reliquary.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "mineral-forms",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/chalcedony.jpg",
+          "width": 784,
+          "height": 1168,
+          "alt": "A photorealistic large translucent chalcedony shell opened on a windowsill, revealing clear quartz, two glowing amber orbs and a braid of pale fibre in soft light.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:11300da4b177a834f3578f52f39e5a21fa7ca3ed2cfd0e40c06f4f56d046ee06"
+    },
+    {
+      "source_id": "crystalline-heart",
+      "canonical_url": "https://dukelume.com/artwork/crystalline-heart",
+      "title": "Crystalline Heart",
+      "year": 2026,
+      "excerpt": "A monstrance of smoky quartz, malachite and mother-of-pearl, blooming from a fractured stone base.",
+      "description_text": "Crystalline Heart is the collection at its most ceremonial — quartz points, malachite and nacre radiating like petals from a jewelled core, set on a kintsugi-veined slab. Part mineral specimen, part reliquary, part sunburst.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "mineral-forms",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/crystalline-heart.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A photorealistic sculptural sunburst of smoky quartz crystal points, malachite and iridescent mother-of-pearl edged in gold, radiating from a jewelled centre on a gold-veined black stone base, against a soft floral painted backdrop.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:ce0c437fa875d7e6ecb45a96caa50b6c48f0a94ed6d5aac256301a10439ec486"
+    },
+    {
+      "source_id": "the-cradle",
+      "canonical_url": "https://dukelume.com/artwork/the-cradle",
+      "title": "The Cradle",
+      "year": 2026,
+      "excerpt": "A bronze husk holding a turquoise core wrapped in gauze, roots reaching above it.",
+      "description_text": "The Cradle is the darkest of the Reliquaries — a metallic pod opened in near-blackness, its turquoise heart veiled in gauze while fine roots search the air above. Protection rendered as architecture.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-cradle.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A dark painterly close-up of a bronze-toned seed pod opened to reveal a veined turquoise egg wrapped in translucent gauze, with fine roots rising behind it against a near-black textured ground.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:21fdd1b6cccaa3e70f693fa2aec0912ab3c0505f248be0c1d63a4b3b0c061f9d"
+    },
+    {
+      "source_id": "seedkeeper",
+      "canonical_url": "https://dukelume.com/artwork/seedkeeper",
+      "title": "Seedkeeper",
+      "year": 2026,
+      "excerpt": "A lantern of oat stems and gauze holding a turquoise stone, painted in pale sea light.",
+      "description_text": "Seedkeeper is the light counterpart to The Cradle — a woven cage of oat stems and cobweb-thin gauze cupping a turquoise stone, set against broad strokes of sea-green and cream. Fragility doing the work of a vault.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/seedkeeper.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A painterly lantern-shaped cage of dried oat stems and sheer gauze cradling a gold-veined turquoise egg, against thick sea-green and cream brushstrokes.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:38a28336d272bab4fbc3b19314f33db06b369d09007a1aebd7098d346b89dad5"
+    },
+    {
+      "source_id": "amber-vespers",
+      "canonical_url": "https://dukelume.com/artwork/amber-vespers",
+      "title": "Amber Vespers",
+      "year": 2026,
+      "excerpt": "A blush petal opened around a glowing amber stone held in a membrane of light.",
+      "description_text": "Amber Vespers is the warmest of the Reliquaries — a peach-and-rose bract parted to show amber lit from within, sealed in a translucent membrane. Evening light, kept.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/amber-vespers.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A painterly blush-pink and cream flower bract opened to reveal a glowing golden amber stone wrapped in a translucent membrane, against a warm peach impasto background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:da734d63515ad1b5ec6c11b1a0fae567c357aa5771b49cd8ae9eb9b3f2778e84"
+    },
+    {
+      "source_id": "ember-grain",
+      "canonical_url": "https://dukelume.com/artwork/ember-grain",
+      "title": "Ember Grain",
+      "subtitle": "The last heat of a harvest",
+      "year": 2026,
+      "excerpt": "A split husk of violet grain revealing a seam of burning amber.",
+      "description_text": "Ember Grain sets the series' warmest core against its coolest surroundings — a violet ear of wheat splitting open on a lens of amber that burns like a coal. The last heat of a harvest.",
+      "process_note": "The husk was painted in dry, dusty strokes so the amber seam could stay glassy — the contrast is in the surface, not the colour.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/ember-grain.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A painterly close-up of a violet-toned ear of wheat split open to reveal a glowing seam of orange amber, against dusty purple and slate-blue impasto strokes.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:3de948a2ca4dc5b4fb76d7e4d198338745db7205aa345bd355d272403dbc10b0"
+    },
+    {
+      "source_id": "the-patriarch",
+      "canonical_url": "https://dukelume.com/artwork/the-patriarch",
+      "title": "The Patriarch",
+      "year": 2026,
+      "excerpt": "A lion in a quilted velvet robe takes his cigar lit for him in a green drawing room.",
+      "description_text": "The Patriarch is the head of the household the Imagined Interiors keep circling — a lion in emerald velvet, entirely at ease while two butlers attend to the fire, the silver and the flame at the end of his cigar. Old money, older instincts.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "imagined-interiors",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-patriarch.jpg",
+          "width": 1537,
+          "height": 1023,
+          "alt": "A photorealistic scene of a lion in a quilted emerald velvet robe seated in a leather wing chair, having his cigar lit by a butler in black tie, with a second butler carrying silver, a marble fireplace and a green panelled drawing room behind.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:580e79b8ae2a5fadb236ddad671769466fda3dfda20d63ce9678408998403728"
+    },
+    {
+      "source_id": "the-weighing",
+      "canonical_url": "https://dukelume.com/artwork/the-weighing",
+      "title": "The Weighing",
+      "year": 2026,
+      "excerpt": "An antique balance holding a violet stone against a single white feather.",
+      "description_text": "The Weighing sets a polished violet stone against one pale feather on a crescent balance — an old allegory painted plainly: what has weight, and what has lightness, and how rarely they settle.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "allegories",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-weighing.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "An old-master style oil painting of an ornate crescent-shaped brass balance on a marble plinth, one pan holding a polished violet stone and the other a single white feather, in warm window light.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:3c35d23a4286d6d17784d2bff64f1a5add5dd5f4474224d621ed2e4e4f8b43cf"
+    },
+    {
+      "source_id": "moonstone-sceptre",
+      "canonical_url": "https://dukelume.com/artwork/moonstone-sceptre",
+      "title": "Moonstone Sceptre",
+      "year": 2026,
+      "excerpt": "A crescent of nacre cradling a moonstone, mounted on a jewelled reliquary base.",
+      "description_text": "Moonstone Sceptre is painted like a museum plate — a pale crescent of mother-of-pearl holding a single luminous moonstone above a stone tablet set with cabochons and worn gold glyphs. An object whose ceremony has been forgotten but not its authority.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "mineral-forms",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/moonstone-sceptre.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "An old-master style oil painting of a ceremonial sceptre — a pale mother-of-pearl crescent holding a glowing moonstone cabochon, on a gilded column above a stone tablet inset with gems and carved glyphs.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:e521748673f50b35084a5f792f14dfff0e0ca269e2797295aa87edc14071c566"
+    },
+    {
+      "source_id": "the-orb",
+      "canonical_url": "https://dukelume.com/artwork/the-orb",
+      "title": "The Orb",
+      "subtitle": "A vessel made, not grown",
+      "year": 2026,
+      "excerpt": "A brass armillary cage holding a smoky quartz heart, set with opals on a malachite base.",
+      "description_text": "The Orb is the Reliquaries idea built in metal rather than grown — a banded brass cage clasping a great smoky quartz, studded with opal and garnet, rising from a rough malachite-veined block. A vessel made deliberately, for keeping.",
+      "process_note": "Metal, stone and cabochons were composed as separate studies, then assembled and relit so the brass reads as one continuous cage.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-orb.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A photorealistic ornate brass armillary cage enclosing a large smoky quartz orb, set with opal, garnet and pearl cabochons, mounted on a rough dark stone base veined with malachite against a gilded damask backdrop.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:05da7d6da9258ec371e35e779b56b6de3cd2409f5253a9577b9e68f353c33461"
+    },
+    {
+      "source_id": "opal-tower",
+      "canonical_url": "https://dukelume.com/artwork/opal-tower",
+      "title": "Opal Tower",
+      "year": 2026,
+      "excerpt": "A stacked column of opal spheres, framed and hung in a lamplit marble room.",
+      "description_text": "Opal Tower shows a Duke&Lume object where it belongs — a column of caged opal spheres, framed in gilt and hung above a fluted cabinet in warm lamplight. A picture of a picture, and of the room that wanted it.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "imagined-interiors",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/opal-tower.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A photorealistic dark interior in warm lamplight: a large gilt-framed painting of a stacked column of caged iridescent opal spheres hangs above a fluted marble-topped cabinet with dried flowers, crystals and an amber lamp.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:cccae47e5f56fa45ffa5ad42705b3a1c97a557aa06e95fd0da171cb589a49840"
+    },
+    {
+      "source_id": "regalia",
+      "canonical_url": "https://dukelume.com/artwork/regalia",
+      "title": "Regalia",
+      "subtitle": "Dressed for a ceremony no one remembers",
+      "year": 2026,
+      "excerpt": "A crane in full court ornament — chains, cabochons and a single gold beak cutting the frame.",
+      "description_text": "Regalia is the most adorned of the Noble Creatures: pink, violet and deep teal plumage laid on in heavy strokes, hung with chains and set stones. The gold beak runs the whole width of the picture and holds the opulence together — without it the ornament would have nowhere to rest.",
+      "process_note": "Palette-knife plumage built in thick passes, then gold leaf laid into the ground behind it. The chains and settings were painted last, so the jewels sit on the feathers rather than over them.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "noble-creatures",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/regalia.jpg",
+          "width": 1085,
+          "height": 1450,
+          "alt": "A heavily impasto painting of a crane in profile, its plumage moving from blush pink through violet to deep teal, hung with fine gold chains, gemstone cabochons and a jewelled collar, with a long gold beak crossing the frame against a gold-leaf and plaster background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:4ca9c1f6c390b9764f12024065d89080d28a3292046d8e67af34ae75f3071a57"
+    },
+    {
+      "source_id": "the-long-field",
+      "canonical_url": "https://dukelume.com/artwork/the-long-field",
+      "title": "The Long Field",
+      "subtitle": "One tree, keeping the whole plain",
+      "year": 2026,
+      "excerpt": "A single golden tree standing alone in an open plain, under a sky that takes up most of the frame.",
+      "description_text": "The Long Field gives almost everything to the sky and the grass, and lets one tree carry the rest. The horizon sits low and far, the colour never rises above ochre and dust — a place recalled rather than visited, where the only thing memory kept in focus is the tree.",
+      "process_note": "Sky and field were scumbled in thin, dry layers until the weave of the ground showed through; the tree is the only part painted wet, so it holds the single clear edge in the picture.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "places-and-memory",
+      "tags": {
+        "subject": [
+          "tree",
+          "field",
+          "horizon"
+        ],
+        "color": [
+          "ochre",
+          "gold",
+          "grey"
+        ],
+        "mood": [
+          "quiet",
+          "solitary",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-long-field.jpg",
+          "width": 1122,
+          "height": 1402,
+          "alt": "A painterly landscape of a solitary round-crowned tree with golden autumn foliage standing in a wide ochre field, beneath a pale grey sky with one soft cloud and distant low hills on the horizon.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:33e434354a841669874bad964550707f2c3f054573b146aa91693bcadba23a94"
+    },
+    {
+      "source_id": "nacre",
+      "canonical_url": "https://dukelume.com/artwork/nacre",
+      "title": "Nacre",
+      "subtitle": "The one vessel that grew its own treasure",
+      "year": 2026,
+      "excerpt": "An oyster shell held open around a great pearl, its rough crust giving way to a mother-of-pearl interior.",
+      "description_text": "Nacre answers the question the rest of the Reliquaries leave open. Every other vessel in the series was given something to keep; this one made it. The shell is split between a barnacled grey exterior and an interior of layered mother-of-pearl, and the pearl sitting in it is too large to be anything but deliberate.",
+      "process_note": "Lit as a single-source still life so the shell's rough outer crust and its polished inner lining come from the same light — the pearl is the only surface allowed a direct highlight.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "tags": {
+        "subject": [
+          "shell",
+          "pearl",
+          "vessel"
+        ],
+        "color": [
+          "pearl",
+          "grey",
+          "cream"
+        ],
+        "mood": [
+          "quiet",
+          "still",
+          "precious"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/nacre.jpg",
+          "width": 1144,
+          "height": 1375,
+          "alt": "A photorealistic still life of a large oyster shell standing upright and open, its rough grey outer crust curving around a lustrous mother-of-pearl interior that cradles a single oversized baroque pearl, against a mottled grey and bronze wall.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:3c75445e06edb3fbdb615a994b806f1a71fd2a6b186c6241f95db8010cc3478a"
+    },
+    {
+      "source_id": "gilded-heron",
+      "canonical_url": "https://dukelume.com/artwork/gilded-heron",
+      "title": "Gilded Heron",
+      "subtitle": "A household that keeps a bird which will never move",
+      "year": 2025,
+      "excerpt": "A heron cast in white and gold, standing perfectly still on a marble plinth in a bright, near-empty room.",
+      "description_text": "Gilded Heron is a room with a single occupant, and the occupant is an object. Polished metal on marble, a large canvas behind it, nothing else asked to happen — a house that keeps a bird which will never move, and treats that as entirely ordinary.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "imagined-interiors",
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/gilded-heron.jpg",
+          "width": 960,
+          "height": 1200,
+          "alt": "A photorealistic white-and-gold heron sculpture standing on a marble plinth in a bright modern interior, with a large abstract painting behind it.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:7a0f84b8350ef1ef453270e3c441af03e902afad3dc34291f73bc96a1199f2e8"
+    },
+    {
+      "source_id": "the-elder",
+      "canonical_url": "https://dukelume.com/artwork/the-elder",
+      "title": "The Elder",
+      "subtitle": "Nothing to prove, and everything hung on it",
+      "year": 2026,
+      "excerpt": "A pale bull facing the viewer square on, hung with gold filigree, amethyst and pearl.",
+      "description_text": "The Elder is the heaviest presence in the Noble Creatures court and the least interested in the fact. Horns banded in gold, a browpiece of amethyst set between them, strands of pearl falling from the ears — ornament piled onto an animal that would stand exactly the same way without any of it.",
+      "process_note": "The wall was built up and scraped back until the plaster showed gold, then the animal was laid over it as one pale mass — the settings and stones are the only part of the picture given a hard edge.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "noble-creatures",
+      "tags": {
+        "subject": [
+          "bull",
+          "animal",
+          "jewellery"
+        ],
+        "color": [
+          "cream",
+          "gold",
+          "amethyst"
+        ],
+        "mood": [
+          "calm",
+          "regal",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-elder.jpg",
+          "width": 1112,
+          "height": 1415,
+          "alt": "A painterly frontal portrait of a cream-coloured bull with gold-banded horns, a gold filigree browpiece set with a large amethyst, strands of pearl and amethyst beads hanging from its ears, and a jewelled collar, against a heavily textured purple and gold-leaf background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:b7c8168597ce8c5fcaadf07d2dcfeed7848a23e826fdabfc24ec4467d27952ad"
+    },
+    {
+      "source_id": "the-clutch",
+      "canonical_url": "https://dukelume.com/artwork/the-clutch",
+      "title": "The Clutch",
+      "subtitle": "A nest that was never going to hatch",
+      "year": 2026,
+      "excerpt": "A dry husk split open on a clutch of turquoise eggs, bedded in pale fibre.",
+      "description_text": "The Clutch is the Reliquaries idea taken at its most literal: a pod broken open to show what it was carrying, and what it was carrying is stone. Veined turquoise eggs sit in fibre that behaves exactly like down — every instinct of a nest, and nothing in it that was ever alive.",
+      "process_note": "Held at macro range so the husk's dust and the stones' polish share one plane of focus; the fibre was left soft so the turquoise reads as the only solid thing in the picture.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "tags": {
+        "subject": [
+          "pod",
+          "stones",
+          "nest"
+        ],
+        "color": [
+          "turquoise",
+          "sand",
+          "brown"
+        ],
+        "mood": [
+          "quiet",
+          "precious",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-clutch.jpg",
+          "width": 784,
+          "height": 1168,
+          "alt": "A photorealistic macro of a dry cream-coloured husk split open to reveal several polished turquoise eggs veined with brown, nested in fine pale fibres.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:6307092656f19bbef3476b7a6a0b614a6ff6874c7b236758b2dfcd44b86e0ac9"
+    },
+    {
+      "source_id": "the-envoy",
+      "canonical_url": "https://dukelume.com/artwork/the-envoy",
+      "title": "The Envoy",
+      "subtitle": "Sent, and in no hurry to say by whom",
+      "year": 2026,
+      "excerpt": "A woman in a patterned turban and a wide collar of black cabochons, painted in old-master oil.",
+      "description_text": "The Envoy carries herself like someone who has already been received. Gold filigree, jet stones, a turban wound in faded red and blue — and a gaze that has decided in advance how much it will give you. The paint stays dark and slow so the jewels do all the talking.",
+      "process_note": "Thin glazes over a warm ground, the way a period portrait is built. Each cabochon was left as a single wet highlight so the gold around it stays matte.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "personae",
+      "tags": {
+        "subject": [
+          "portrait",
+          "jewellery",
+          "turban"
+        ],
+        "color": [
+          "gold",
+          "black",
+          "umber"
+        ],
+        "mood": [
+          "composed",
+          "regal",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-envoy.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "An old-master style oil portrait of a Black woman in a richly patterned turban with a gold browpiece, long gold earrings and a wide collar set with rows of polished black cabochons, against a dark olive background.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:f982aebccaeffb0037a85fffdda043aa4420709fa1418e10785730e7c195023f"
+    },
+    {
+      "source_id": "the-herbarium",
+      "canonical_url": "https://dukelume.com/artwork/the-herbarium",
+      "title": "The Herbarium",
+      "subtitle": "A specimen sheet with something hidden in it",
+      "year": 2026,
+      "excerpt": "Dried ginkgo leaves fanned across teal plaster, with turquoise and pale stones nested where the stems meet.",
+      "description_text": "The Herbarium lays a ginkgo out the way a collector would — every leaf turned to show its veins — and then hides a small hoard at the join. Turquoise, quartz and a single rose pebble sit in the tangle, kept by leaves that dried a long time ago.",
+      "process_note": "The ground was laid in thick teal and cream strokes and left to set first, so the leaves could be placed on a surface that already had weather in it.",
+      "medium_raw": "Digital painting",
+      "artform": "Digital art",
+      "style": "painterly",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "ornamental-nature",
+      "tags": {
+        "subject": [
+          "leaves",
+          "stones",
+          "botanical"
+        ],
+        "color": [
+          "teal",
+          "cream",
+          "turquoise"
+        ],
+        "mood": [
+          "quiet",
+          "delicate",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/the-herbarium.jpg",
+          "width": 720,
+          "height": 1280,
+          "alt": "Dried cream-coloured ginkgo leaves fanned out on a thickly painted teal and grey plaster ground, with rough turquoise pieces, a rose pebble and pale quartz nested among the stems.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:f151740a1d442a54e3c690af76c66105fec0e27ce65f350433282aa91c935c79"
+    },
+    {
+      "source_id": "chrysalis",
+      "canonical_url": "https://dukelume.com/artwork/chrysalis",
+      "title": "Chrysalis",
+      "subtitle": "Faceted, and still deciding to open",
+      "year": 2026,
+      "excerpt": "A bud parting around a faceted crystal shot through with green.",
+      "description_text": "Chrysalis puts the treasure where the flower should be. Pink-and-cream bracts open just far enough to show a quartz point with an emerald field caught inside it — a bloom that skipped the petal stage and went straight to stone.",
+      "process_note": "Lit from behind so the inclusions catch while the bracts stay opaque — the crystal is the only part of the picture allowed to transmit light.",
+      "medium_raw": "Digital artwork",
+      "artform": "Digital art",
+      "style": "photorealistic",
+      "price": {
+        "visibility": "on_request"
+      },
+      "availability": "for_sale",
+      "edition": {
+        "physical_original": false,
+        "digital_file_for_sale": true,
+        "print_available": true
+      },
+      "status": "published",
+      "collection_id": "reliquaries",
+      "tags": {
+        "subject": [
+          "bud",
+          "crystal",
+          "botanical"
+        ],
+        "color": [
+          "blush",
+          "green",
+          "cream"
+        ],
+        "mood": [
+          "delicate",
+          "precious",
+          "still"
+        ]
+      },
+      "images": [
+        {
+          "role": "primary",
+          "url": "https://dukelume.com/artworks/chrysalis.jpg",
+          "width": 1024,
+          "height": 1536,
+          "alt": "A photorealistic close-up of a pink-and-cream bud whose bracts have parted around a faceted transparent crystal filled with a field of green and gold inclusions.",
+          "position": 0
+        }
+      ],
+      "content_hash": "sha256:1766d5a36ed3995f31f4b447141d4f990008590dde51dd262d0c37c995bc254d"
+    }
+  ],
+  "artworks_count": 39
+}
